@@ -1,0 +1,1 @@
+slack-emoji-exporter should support the following use cases:
