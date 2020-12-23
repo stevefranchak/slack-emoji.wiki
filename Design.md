@@ -5,6 +5,6 @@ User-Provided Target Directory? | User-Provided Target Archive File? | Derived A
 ## Takeaways
 
 * An existing archive's emojis are never deleted. If this behavior is desired, this could be a new feature that is opt-in per a CLI flag.
-* Before doing _anything_ in the path where there is an existing archive file, the program must check that the file `{archive}`.bak does not already exist. If it does, the program should cowardly abort.
+* Before doing _anything_ if there is an existing archive file, the program must check that the file `{archive}`.bak does not already exist. If it does, the program should cowardly abort.
   * Possible feature: opt-in CLI flag to always save the backup archive. Backup archives will need to be numerically sequenced. The program will not cowardly abort if a backup file already exists; instead, it will determine the new backup's filename based on the existing backup filenames. Kind of like rotating logs except not.
     * Possible feature add-on: Specify a totally different directory to save accumulated backups. Or maybe any ol' backup even if you don't want it saved?
