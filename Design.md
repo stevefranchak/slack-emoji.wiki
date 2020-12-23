@@ -1,6 +1,8 @@
 User-Provided Target Directory? | User-Provided Target Archive File? | Derived Archive Filename | Expected Behavior
 ---: | ---: | --- | ---
 ✅ | ❌ | `{slack_workspace}`_exported_emojis.tar.gz | 1. If the user-provided directory does not contain the derived archive filename, a new archive file is created as the derived filename. All emojis from `{slack_workspace}` are downloaded and an emoji metadata file is created.<br/><br/>2. If the user-provided directory does contain the derived archive filename, <ol><li>the latest emoji metadata is fetched from `{slack_workspace}`</li><li>the archive is extracted into a temp directory</li><li>the archive's emoji metadata is loaded into a HashSet(?)</li><li>any emojis from the latest that do not have a matching emoji in the HashSet(?) (TODO: determine set value [does changing an emoji that has the same name create a different link?]) are added to the archive's emoji metadata and downloaded into the archive</li><li>the archive is saved at its original filepath (the original archive will be moved to `{slack_workspace}`_exported_emojis.tar.gz.bak until the new archive is successfully saved).</li></ol>
+❌ | ✅  | |
+✅ | ✅  | N/A | This isn't possible. The single required positional argument for the target archive's filepath will either point to an existing directory or will be a filename within an existing directory that either exists or does not yet exist.
 
 ## Takeaways
 
