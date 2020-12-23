@@ -8,3 +8,4 @@ User-Provided Target Directory? | User-Provided Target Archive File? | Derived A
 * Before doing _anything_ if there is an existing archive file, the program must check that the file `{archive}`.bak does not already exist. If it does, the program should cowardly abort.
   * Possible feature: opt-in CLI flag to always save the backup archive. Backup archives will need to be numerically sequenced. The program will not cowardly abort if a backup file already exists; instead, it will determine the new backup's filename based on the existing backup filenames. Kind of like rotating logs except not.
     * Possible feature add-on: Specify a totally different directory to save accumulated backups. Or maybe any ol' backup even if you don't want it saved?
+* Should there be a live-dangerously CLI flag that does not create a backup of the archive?
