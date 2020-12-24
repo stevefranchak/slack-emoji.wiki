@@ -11,3 +11,10 @@ User-Provided Target Directory? | User-Provided Target Archive File? | Derived A
   * Possible feature: opt-in CLI flag to always save the backup archive. Backup archives will need to be numerically sequenced. The program will not cowardly abort if a backup file already exists; instead, it will determine the new backup's filename based on the existing backup filenames. Kind of like rotating logs except not.
     * Possible feature add-on: Specify a totally different directory to save accumulated backups. Or maybe any ol' backup even if you don't want it saved?
 * Should there be a live-dangerously CLI flag that does not create a backup of the archive?
+
+## Other Considerations
+
+* Give more options on how to pass the `SLACK_TOKEN` to the program. Currently, the only way to provide it is via an environment variable.
+* Instead of passing everything via CLI, allow the user to set up a config file?
+  * This will probably require all CLI args to be optional args.
+  * Need to define precedence.
