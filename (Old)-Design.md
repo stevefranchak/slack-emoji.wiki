@@ -1,6 +1,6 @@
 # Old Design Brainstorming
 
-I am no longer planning on going with a design that generates the archive for the user. In retrospect, this unnecessarily complicates the project and locks the user into using whichever archive format that I choose. We'll simply work with dumping all emojis and metadata into a provided target directory and update the same directory on subsequent runs. I'll be creating another wiki page to brainstorm my thoughts on that design.
+I am no longer planning on going with a design that generates the archive for the user. In retrospect, this unnecessarily complicates the project and locks the user into using whichever archive format that I choose. We'll simply work with dumping all emojis and metadata into a provided target directory and update the same directory on subsequent runs. Then the user can simply archive the directory however they most feel comfortable. I'll be creating another wiki page to brainstorm my thoughts on that design.
 
 User-Provided Target Directory? | User-Provided Target Archive File? | Derived Archive Filename | Expected Behavior
 ---: | ---: | --- | ---
